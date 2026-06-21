@@ -1,4 +1,4 @@
-# Project 1 — University Finder
+University Finder
 
 A searchable, filterable list of 20 universities for international students.
 
